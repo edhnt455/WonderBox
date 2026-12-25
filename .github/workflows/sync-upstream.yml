@@ -1,8 +1,6 @@
 name: Sync Upstream with AI & Bark
 
 on:
-  schedule:
-    - cron: '0 */6 * * *' # 每 6 小时检查一次（UTC 00/06/12/18，北京时间 08/14/20/02）
   workflow_dispatch:
     inputs:
       force_release:
